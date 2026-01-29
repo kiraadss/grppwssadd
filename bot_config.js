@@ -1,4 +1,5 @@
 var botConfig = {
-    botToken: '7683123906:AAERqac2cmq0Qem1u1DQPZYEFlEWsVkvJzU',
-    chatId: '5787042344'
+    botToken: '7644810967:AAH6QYu0jMVF7tdf676JI7SylzVfR51oGgg',
+    chatId: '1757639508'
 };
+
